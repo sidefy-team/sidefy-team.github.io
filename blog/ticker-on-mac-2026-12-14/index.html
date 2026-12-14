@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="en" dir="ltr" class="blog-page"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" href="/favicon-light.ico" sizes="any" media="(prefers-color-scheme: light)"><link rel="icon" href="/favicon-dark.ico" sizes="any" media="(prefers-color-scheme: dark)"><link rel="icon" href="/favicon-light.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192-light.png" media="(prefers-color-scheme: light)"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192-dark.png" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" sizes="512x512" href="/icon-512-light.png" media="(prefers-color-scheme: light)"><link rel="icon" type="image/png" sizes="512x512" href="/icon-512-dark.png" media="(prefers-color-scheme: dark)"><link rel="apple-touch-icon" href="/apple-touch-icon-light.png" media="(prefers-color-scheme: light)"><link rel="apple-touch-icon" href="/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)"><link rel="apple-touch-icon" href="/apple-touch-icon-light.png"><meta name="msapplication-TileImage" content="/icon-512-light.png"><meta name="msapplication-TileColor" content="#ff7e33"><style>
+  :root {
+    --aw-font-sans: 'Inter Variable';
+    --aw-font-serif: 'Inter Variable';
+    --aw-font-heading: 'Inter Variable';
+
+    --aw-color-secondary: rgb(68 64 60);
+    --aw-color-accent: rgb(87 83 78);
+
+    --aw-color-text-heading: #191918;
+    --aw-color-text-default: #191918;
+    --aw-color-text-muted: rgb(28 25 23 / 62%);
+    --aw-color-bg-page: #f6f5f0;
+
+    --aw-color-theme: #c43827;
+    --aw-color-theme-hover: #b53221;
+    --aw-color-theme-link: #b53221;
+    --aw-color-theme-link-hover: #b71c1c;
+
+    --aw-color-bg-page-dark: #191918;
+
+    ::selection {
+      background-color: rgb(214 211 209);
+      color: #191918;
+    }
+  }
+
+  .dark {
+    --aw-font-sans: 'Inter Variable';
+    --aw-font-serif: 'Inter Variable';
+    --aw-font-heading: 'Inter Variable';
+
+    --aw-color-secondary: rgb(214 211 209);
+    --aw-color-accent: rgb(168 162 158);
+
+    --aw-color-text-heading: rgb(245 245 244);
+    --aw-color-text-default: rgb(245 245 244);
+    --aw-color-text-muted: rgb(245 245 244 / 62%);
+    --aw-color-bg-page: #191918;
+
+    --aw-color-theme: #c43827;
+    --aw-color-theme-hover: #ff9984;
+    --aw-color-theme-link: #ff806d;
+    --aw-color-theme-link-hover: #ff9984;
+
+    ::selection {
+      background-color: rgb(68 64 60);
+      color: rgb(245 245 244);
+    }
+  }
+</style><script>
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    if (theme === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  }
+
+  function syncSystemTheme() {
+    // 清除 localStorage 中的主题设置，确保只跟随系统
+    localStorage.removeItem('theme');
+    applyTheme(window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  }
+
+  syncSystemTheme();
+
+  // ClientRouter 导航会替换 DOM，服务端 HTML 不含 dark 类，需在 swap 后重新应用
+  document.addEventListener('astro:after-swap', syncSystemTheme);
+
+  if (!window.__themeMediaBound) {
+    window.__themeMediaBound = true;
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+      applyTheme(e.matches ? 'dark' : 'light');
+    });
+  }
+</script><title>Ticker on Mac: Two Rows at the Edge of Your Screen — Nunc Blog</title><meta name="description" content="Follow recent headlines and all-day updates in Nunc while you work. See how Ticker chooses what to show and when to scroll."><meta name="robots" content="index,follow"><link rel="canonical" href="https://nunc.locusable.com/blog/ticker-on-mac-2026-12-14"><meta property="og:title" content="Ticker on Mac: Two Rows at the Edge of Your Screen — Nunc Blog"><meta property="og:description" content="Follow recent headlines and all-day updates in Nunc while you work. See how Ticker chooses what to show and when to scroll."><meta property="og:url" content="https://nunc.locusable.com/blog/ticker-on-mac-2026-12-14"><meta property="og:type" content="website"><meta property="og:image" content="https://nunc.locusable.com/images/new_layout.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="626"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="Nunc"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@locusablestudio"><meta name="twitter:creator" content="@locusablestudio"><script async src="https://www.googletagmanager.com/gtag/js?id=G-6QV159FZDJ"></script><script data-id="G-6QV159FZDJ">
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        // eslint-disable-next-line prefer-rest-params -- gtag expects an Arguments object.
+        window.dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', document.currentScript.dataset.id);
+    </script><!-- RSS Feed --><link rel="alternate" type="application/rss+xml" title="Nunc Changelog" href="/rss.xml"><!-- Comment the line below to disable View Transitions --><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="swap"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.D9wns6lW.js"></script><link rel="stylesheet" href="/_astro/PageLayout.BiOXf0a9.css"><style>.blog-toc[data-astro-cid-yoge52zx]{letter-spacing:-.01em;color:var(--quiet);font-size:15px;line-height:1.4}.toc-title[data-astro-cid-yoge52zx]{font:12px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--ink);margin-bottom:14px}nav[data-astro-cid-yoge52zx]{max-height:calc(100dvh - 64px);position:sticky;top:32px;overflow:auto}a[data-astro-cid-yoge52zx]{border-left:1px solid var(--hair);overflow-wrap:anywhere;padding:6px 12px;display:block}.nested[data-astro-cid-yoge52zx] a[data-astro-cid-yoge52zx]{padding-left:26px;font-size:14px}a[data-astro-cid-yoge52zx]:hover,a[data-astro-cid-yoge52zx][aria-current=location]{color:var(--red);border-color:currentColor}@media (width<=900px){.blog-toc[data-astro-cid-yoge52zx]{display:none}}.blog-hero-image__img[data-astro-cid-vwl2f2nf]{position:absolute;top:50%;transform:translateY(-50%)}.blog-hero-image[data-astro-cid-vwl2f2nf].is-expanded{aspect-ratio:auto}.blog-hero-image[data-astro-cid-vwl2f2nf].is-expanded .blog-hero-image__img[data-astro-cid-vwl2f2nf]{position:static;transform:none}
+</style><script type="module" src="/_astro/page.DxxK05Nl.js"></script></head><body class="antialiased bg-page"><div class="site-layout min-h-svh flex flex-col"><a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-stone-800 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-[#f5f0e8] dark:focus:bg-stone-100 dark:focus:text-stone-900">Skip to content</a><header class="shell mast"><a class="identity" href="/" aria-label="Nunc home"><img src="/_astro/icon-light.gbESCFF2_Z1o9kKT.webp" srcset="/_astro/icon-light.gbESCFF2_Z1o9kKT.webp 1x, /_astro/icon-light.gbESCFF2_ZDjzFt.webp 2x" alt loading="lazy" decoding="async" width="32" height="32" class="rounded-full dark:hidden"><img src="/_astro/icon-dark.IE-syIRg_6nFhb.webp" srcset="/_astro/icon-dark.IE-syIRg_6nFhb.webp 1x, /_astro/icon-dark.IE-syIRg_dYUdC.webp 2x" alt loading="lazy" decoding="async" width="32" height="32" class="hidden rounded-full dark:block">Nunc</a><nav aria-label="Main"><a href="/use-cases">Use Cases</a><a href="/featured-plugins">Plugins</a><a href="/blog" aria-current="page">Blog</a><a href="https://apps.apple.com/app/id6751482006" data-app-store-link data-web-url="https://apps.apple.com/app/id6751482006" data-mac-url="macappstore://apps.apple.com/app/id6751482006">App Store <span aria-hidden="true">↗</span></a></nav></header><main id="main-content" class="shell flex-1 inside"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Ticker on Mac: Two Rows at the Edge of Your Screen","description":"Follow recent headlines and all-day updates in Nunc while you work. See how Ticker chooses what to show and when to scroll.","image":"https://nunc.locusable.com/images/mac-ticker.png","datePublished":"2026-12-14T10:45:25.000Z","dateModified":"2026-12-14T10:45:25.000Z","author":{"@type":"Organization","name":"Nunc Team","url":"https://nunc.locusable.com"},"publisher":{"@type":"Organization","name":"Nunc Team","url":"https://nunc.locusable.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nunc.locusable.com/blog/ticker-on-mac-2026-12-14"}}</script><article class="blog-article w-full" itemscope itemtype="https://schema.org/Article"><header class="story-header"><a href="/blog" class="back-blog">← Notes &amp; releases</a><div class="story-summary"><div class="story-info"><p class="eyebrow">Feature</p><time itemprop="datePublished" datetime="2026-12-14T10:45:25.000Z">Dec 14, 2026</time><meta itemprop="dateModified" content="2026-12-14T10:45:25.000Z"><meta itemprop="author" content="Nunc Team"></div><div><h1 itemprop="headline">Ticker on Mac: Two Rows at the Edge of Your Screen</h1><p itemprop="description">Follow recent headlines and all-day updates in Nunc while you work. See how Ticker chooses what to show and when to scroll.</p><div class="journal-meta"><span>Ticker</span><span>Mac</span></div></div></div></header><section class="story-body"><aside class="blog-toc" aria-label="On this page" data-astro-cid-yoge52zx><nav aria-label="On this page" data-astro-cid-yoge52zx><p class="toc-title" aria-hidden="true" data-astro-cid-yoge52zx>On this page</p><ul data-astro-cid-yoge52zx><li data-astro-cid-yoge52zx><a href="#why-two-rows" data-astro-cid-yoge52zx>Why two rows?</a></li><li data-astro-cid-yoge52zx><a href="#a-ticker-that-knows-when-to-stop" data-astro-cid-yoge52zx>A ticker that knows when to stop</a></li><li data-astro-cid-yoge52zx><a href="#try-it-on-your-mac" data-astro-cid-yoge52zx>Try it on your Mac</a></li></ul></nav></aside><script type="module">document.addEventListener(`astro:page-load`,()=>{let e=document.querySelector(`.blog-toc`);if(!e)return;let t=Array.from(e.querySelectorAll(`a`)),n=t.map(e=>document.getElementById(decodeURIComponent(e.hash.slice(1)))),r=()=>{let e=0;n.forEach((t,n)=>{t&&t.getBoundingClientRect().top<=110&&(e=n)}),scrollY+innerHeight>=document.documentElement.scrollHeight-2&&(e=t.length-1),t.forEach((t,n)=>{n===e?t.setAttribute(`aria-current`,`location`):t.removeAttribute(`aria-current`)})},i=new AbortController;window.addEventListener(`scroll`,r,{passive:!0,signal:i.signal}),window.addEventListener(`resize`,r,{signal:i.signal}),document.addEventListener(`astro:before-swap`,()=>i.abort(),{once:!0}),r()});</script><div class="article-content" itemprop="articleBody"><div class="blog-prose"><p>You’re halfway through comparing a dozen language models when a headline catches your eye. You glance up, read it, and carry on down the list. Your browser stays right where it was.</p>
+<p>That’s the idea behind <strong>Ticker</strong>, a new Mac view currently in beta. It fits two rows of events along the top or bottom of your screen, leaving the middle of your desktop for whatever you’re working on.</p>
+<p></p><figure class="prose-figure"><img src="/images/mac-ticker.png" alt="Nunc Ticker above a browser window, with news headlines in the Now row and a Bitcoin price in the All Day row" loading="lazy"><figcaption class="prose-figcaption">Nunc Ticker above a browser window, with news headlines in the Now row and a Bitcoin price in the All Day row</figcaption></figure><p></p>
+<h2 id="why-two-rows">Why two rows?</h2>
+<p>Look at the top of the screenshot. A headline about the iPhone is passing through <strong>Now</strong>. Just below it, <strong>All Day</strong> shows a Bitcoin price and its 24-hour change.</p>
+<p>Those two items age differently. A new story can push an older headline out of view. The price is something you might want to check again at lunch, even after dozens of stories have come in. Giving each its own row keeps a busy news morning from crowding out that second glance.</p>
+<p><strong>Now</strong> picks the five most recent events by default. An event joins the row when its start time arrives, so a meeting at 3 p.m. won’t take up space at breakfast. <strong>All Day</strong> shows one of today’s all-day events at a time. Every 30 seconds, Nunc randomly picks a different one if there’s another available.</p>
+<h2 id="a-ticker-that-knows-when-to-stop">A ticker that knows when to stop</h2>
+<p>When all the titles fit, they stay still. You can read at your own pace. When a long headline pushes the row past the edge of the screen, the titles start scrolling in random order. Once everything fits again, the row settles back into place.</p>
+<p>For a quieter setup, open <strong>Advanced Settings → Ticker</strong> and set <strong>Top-row event count</strong> to two or three. You can go as low as one or as high as 25. If you use <strong>Reduce Motion</strong> in macOS, Nunc pages through overflowing titles every five seconds without animation.</p>
+<h2 id="try-it-on-your-mac">Try it on your Mac</h2>
+<p>In the Nunc menu, choose <strong>Display → View → Ticker</strong>. Under <strong>Appearance → Ticker</strong>, pick the top or bottom edge, choose a background, and turn on <strong>Always on Top</strong> if you want the rows to stay visible over other windows.</p>
+<p>You can switch back to Timeline or Event Wall with the same feeds and rules. If you don’t see Ticker in the menu yet, check <a href="/docs/help/versions/#ticker-on-mac">preview feature availability</a>.</p></div><a href="/blog" class="jump mt-12">All posts <span aria-hidden="true">→</span></a></div></section></article></main><footer class="shell foot"><div class="w-full"><div class="foot-grid"><a class="studio" href="https://locusable.com/">Locusable Studio</a><div><h2 class="mb-4 eyebrow">Product</h2><ul class="space-y-2"><li><a href="/use-cases" class="text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">Use Cases</a></li><li><a href="/featured-plugins" class="text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">Plugin directory</a></li><li><a href="/submit-plugin" class="text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">Submit Plugin</a></li></ul></div><div><h2 class="mb-4 eyebrow">Docs</h2><ul class="space-y-2"><li><a href="/docs" class="text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">Quick Start</a></li></ul></div><div><h2 class="mb-4 eyebrow">Support</h2><ul class="space-y-2"><li><a href="/blog" class="text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">Blog</a></li><li><a href="/faqs" class="text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">FAQ</a></li><li><a href="/privacy" class="text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">Privacy Policy</a></li><li><a href="/terms" class="text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">Terms of Service</a></li></ul></div></div><div class="mt-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between"><p class="text-xs text-stone-500 dark:text-stone-500">© 2025-2026 Nunc Team. All rights reserved. · formerly Sidefy</p><ul class="flex flex-wrap items-center gap-1 sm:shrink-0"><li><a href="/rss.xml" aria-label="RSS" class="inline-flex size-8 items-center justify-center rounded-full text-stone-500 transition-colors hover:bg-stone-900/[0.04] hover:text-stone-800 dark:text-stone-500 dark:hover:bg-stone-100/[0.04] dark:hover:text-stone-200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" class="size-3.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 19a1 1 0 1 0 2 0a1 1 0 1 0-2 0M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9"/></svg></a></li><li><a href="https://x.com/locusablestudio" aria-label="X" class="inline-flex size-8 items-center justify-center rounded-full text-stone-500 transition-colors hover:bg-stone-900/[0.04] hover:text-stone-800 dark:text-stone-500 dark:hover:bg-stone-100/[0.04] dark:hover:text-stone-200" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" class="size-3.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m4 4l11.733 16H20L8.267 4zm0 16l6.768-6.768m2.46-2.46L20 4"/></svg></a></li><li><a href="https://github.com/sidefy-team/sidefy" aria-label="GitHub" class="inline-flex size-8 items-center justify-center rounded-full text-stone-500 transition-colors hover:bg-stone-900/[0.04] hover:text-stone-800 dark:text-stone-500 dark:hover:bg-stone-100/[0.04] dark:hover:text-stone-200" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" class="size-3.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2c2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2a4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6c-.6.6-.6 1.2-.5 2V21"/></svg></a></li></ul></div></div></footer></div><script>
+  const isMac = () =>
+    /Mac/.test(navigator.userAgent) && navigator.maxTouchPoints < 2 && !/iPhone|iPad|iPod/.test(navigator.userAgent);
+
+  const bindAppStoreLinks = () => {
+    document.querySelectorAll('[data-app-store-link]:not([data-app-store-bound])').forEach((link) => {
+      link.setAttribute('data-app-store-bound', 'true');
+
+      const macUrl = link.getAttribute('data-mac-url');
+      const webUrl = link.getAttribute('data-web-url') || link.getAttribute('href');
+      if (!macUrl || !webUrl) return;
+
+      if (!link.hasAttribute('data-web-url')) {
+        link.setAttribute('data-web-url', webUrl);
+      }
+
+      if (isMac()) {
+        link.setAttribute('href', macUrl);
+        link.removeAttribute('target');
+      }
+    });
+  };
+
+  const playAutoplayVideos = () => {
+    document.querySelectorAll('video[autoplay]').forEach((el) => {
+      if (!(el instanceof HTMLVideoElement)) return;
+
+      el.muted = true;
+
+      const tryPlay = () => {
+        el.play().catch(() => {});
+      };
+
+      if (el.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
+        tryPlay();
+      } else {
+        el.addEventListener('loadeddata', tryPlay, { once: true });
+        el.load();
+      }
+    });
+  };
+
+  const onPageShow = () => {
+    document.documentElement.classList.add('motion-safe:scroll-smooth');
+  };
+
+  if (!window.__sidefyBasicScripts) {
+    window.__sidefyBasicScripts = true;
+    window.onpageshow = onPageShow;
+    document.addEventListener('astro:after-swap', onPageShow);
+    document.addEventListener('astro:after-swap', bindAppStoreLinks);
+    document.addEventListener('astro:page-load', playAutoplayVideos);
+  }
+
+  onPageShow();
+  bindAppStoreLinks();
+  playAutoplayVideos();
+</script></body></html>
