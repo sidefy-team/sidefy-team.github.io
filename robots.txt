@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://sidefy.locusable.com/sitemap-index.xml
+Sitemap: https://nunc.locusable.com/sitemap-index.xml
